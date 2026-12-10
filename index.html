@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moshfiqur Rahman</title>
+<meta name="description" content="Moshfiqur Rahman — Director, Producer & Senior Video Editor based in Dhaka. 400+ OVCs, TVCs, AVs and documentaries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Manrope:wght@400;500;700&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cinematic, confident, warm — a director's calling card.
+   IDEA: a film set at night — the page behaves like a lit stage seen through a viewfinder.
+   PICTURE: a live 3D scene of a turning reel of film frames, lens rings and drifting light dust.
+   COLOUR and TYPE: teal-and-orange colour grade (deep teal ground, tungsten orange accent, cream ink); Barlow Condensed + Manrope.
+   LAYOUT: full-bleed hero over the 3D stage, then showreel, process, experience, clients, contact bands. */
+:root{color-scheme:dark;--bg:#071417;--bg2:#0c2026;--ink:#f3eee6;--mute:#a9bcbc;--acc:#ff7a3d;--acc2:#3fd0c9;--line:rgba(243,238,230,.12);--card:rgba(12,32,38,.62)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+a{color:inherit}
+.band{position:relative;padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#stage{position:fixed;inset:0;z-index:0;background:radial-gradient(120% 80% at 70% 20%,#123a40 0%,var(--bg) 60%)}
+#stage canvas{display:block;width:100%;height:100%}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(3,10,12,.75) 100%)}
+main,footer{position:relative;z-index:2}main{padding-top:68px}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:rgba(7,20,23,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{font-family:"Barlow Condensed";font-weight:700;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.rec{width:10px;height:10px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:8px;font-size:15px}
+.links a:hover,.links a:focus-visible{color:var(--ink);background:rgba(255,255,255,.06)}
+@media(max-width:760px){.links a:not(.cta){display:none}}
+.cta{background:var(--acc)!important;color:#1a0d05!important;font-weight:700}
+</style>
+<div id="stage" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<nav>
+  <a class="brand" href="#top"><span class="rec"></span>Moshfiqur Rahman</a>
+  <div class="links">
+    <a href="#work">Showreel</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#experience">Experience</a><a href="#clients">Clients</a><a class="cta" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<style>
+.hero{min-height:calc(100vh - 68px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.kicker{color:var(--acc2);font-weight:700;font-size:15px;margin:0 0 14px}
+.hero h1{font-size:clamp(54px,9vw,124px);line-height:.92;letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--acc)}
+.role{font-size:clamp(18px,2.2vw,24px);margin:18px 0 0;color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.btn.main{background:var(--acc);color:#1a0d05;border-color:var(--acc)}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;max-width:560px}
+.stat b{display:block;font-family:"Barlow Condensed";font-size:clamp(32px,4vw,46px);line-height:1;color:var(--ink)}
+.stat small{color:var(--mute);font-size:13px;line-height:1.3;display:block;margin-top:6px}
+.frame{perspective:1000px}
+.vf{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;transform-style:preserve-3d;transition:transform .25s ease-out;box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 1px var(--line)}
+.vf img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.04)}
+.vf::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,20,23,.85))}
+.corner{position:absolute;width:34px;height:34px;border:3px solid var(--ink);z-index:2;opacity:.9}
+.c1{top:16px;left:16px;border-right:0;border-bottom:0}.c2{top:16px;right:16px;border-left:0;border-bottom:0}
+.c3{bottom:16px;left:16px;border-right:0;border-top:0}.c4{bottom:16px;right:16px;border-left:0;border-top:0}
+.hud{position:absolute;left:24px;right:24px;bottom:26px;z-index:3;display:flex;justify-content:space-between;font:600 14px/1 "Barlow Condensed";letter-spacing:.04em;color:var(--ink)}
+.hud i{font-style:normal;color:#ff6b5f}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:32px}.frame{max-width:280px;width:100%;margin:0 auto;order:-1}}
+</style>
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">Director · Producer · Senior Video Editor — Dhaka, Bangladesh</p>
+      <h1>Moshfiqur <span>Rahman</span></h1>
+      <p class="role">Combining artistic expression with communication objectives — OVCs, TVCs, corporate AVs and documentaries that move people and brands.</p>
+      <div class="btns">
+        <a class="btn main" href="#work">▶&nbsp; Watch showreels</a>
+        <a class="btn" href="#contact">Hire for a project</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>400+</b><small>directorial ventures</small></div>
+        <div class="stat"><b>13+</b><small>years behind the camera</small></div>
+        <div class="stat"><b>40+</b><small>brands &amp; organisations</small></div>
+      </div>
+    </div>
+    <div class="frame">
+      <div class="vf" id="vf">
+        <img id="me" alt="Portrait of Moshfiqur Rahman"><script src="photo.js"></script>
+        <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+        <div class="hud"><span><i>●</i> REC</span><span id="tc">00:00:00:00</span><span>4K · 25p</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat{display:block;position:relative;margin-top:32px;border-radius:24px;overflow:hidden;text-decoration:none;border:1px solid var(--line);box-shadow:0 50px 100px -30px rgba(0,0,0,.85);transition:transform .35s,box-shadow .35s}
+.feat:hover,.feat:focus-visible{transform:translateY(-6px);box-shadow:0 60px 110px -30px rgba(0,0,0,.9),0 0 0 2px var(--acc)}
+.thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0c2026}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.feat:hover .thumb img,.pj:hover .thumb img{transform:scale(1.05)}
+.feat .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(4,12,14,.9))}
+.play{position:absolute;inset:0;margin:auto;width:88px;height:88px;border-radius:50%;background:rgba(255,122,61,.95);display:grid;place-items:center;box-shadow:0 0 0 14px rgba(255,122,61,.2);transition:transform .25s;z-index:2}
+.feat:hover .play{transform:scale(1.1)}
+.play::before{content:"";margin-left:7px;border-left:28px solid #1a0d05;border-top:17px solid transparent;border-bottom:17px solid transparent}
+.fcap{position:absolute;left:clamp(16px,3vw,36px);right:clamp(16px,3vw,36px);bottom:clamp(14px,3vw,30px);z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.fcap h3{font-size:clamp(28px,4vw,48px)}
+.fcap span{color:var(--acc2);font-weight:700;font-size:15px}
+.fcap .len{font:600 18px/1 "Barlow Condensed";background:rgba(0,0,0,.55);padding:8px 12px;border-radius:8px;color:var(--ink)}
+@media(max-width:560px){.play{width:64px;height:64px}.play::before{border-left-width:20px;border-top-width:12px;border-bottom-width:12px;margin-left:5px}}
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Showreel</h2>
+    <p class="lead">A director's cut across TVCs, OVCs, brand films and corporate AVs. Tap to watch on YouTube.</p>
+    <a class="feat" href="https://www.youtube.com/watch?v=5TRS2JPeakU" target="_blank" rel="noopener" aria-label="Watch Showreel 2026 on YouTube">
+      <div class="thumb"><img src="https://i.ytimg.com/vi/5TRS2JPeakU/maxresdefault.jpg" alt="Showreel 2026 thumbnail"><span class="play"></span></div>
+      <div class="fcap"><div><span>Director's showreel</span><h3>Showreel 2026</h3></div><b class="len">1:18</b></div>
+    </a>
+  </div>
+</section>
+
+<style>
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.fil button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:600 15px Manrope;cursor:pointer}
+.fil button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1a0d05}
+.fil button:focus-visible,.pj:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px;margin-top:24px}
+.pj{display:block;text-decoration:none;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .3s,box-shadow .3s}
+.pj:hover{transform:translateY(-5px) rotateX(2deg);box-shadow:0 26px 50px -18px rgba(0,0,0,.8),0 0 0 1px var(--acc)}
+.pj .mini{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:rgba(255,122,61,.95);display:grid;place-items:center}
+.pj .mini::before{content:"";margin-left:3px;border-left:12px solid #1a0d05;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.pj .pb{padding:14px 16px 16px}
+.pj .pb span{font-size:13px;font-weight:700;color:var(--acc2)}
+.pj .pb h3{font:600 17px/1.35 Manrope,"Hind Siliguri",sans-serif;margin-top:4px}
+.more{display:flex;justify-content:center;margin-top:30px}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Recent TVCs, OVCs, corporate AVs and brand activations directed by Moshfiqur Rahman. Each opens on YouTube.</p>
+    <div class="fil" id="fil" role="group" aria-label="Filter projects"></div>
+    <div class="pgrid" id="pgrid"></div>
+    <div class="more"><a class="btn main" href="https://www.youtube.com/@thetindrum689/videos" target="_blank" rel="noopener">See all projects on YouTube</a></div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about .big{font-size:clamp(22px,2.6vw,30px);line-height:1.35;margin:0}
+.big em{font-style:normal;color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:15px}
+.edu{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.edu li{padding:18px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.edu b{display:block;font-size:17px}.edu span{color:var(--mute);font-size:15px}
+.sub{font:600 24px/1.1 "Barlow Condensed";margin:0 0 14px;color:var(--acc2)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about" style="background:linear-gradient(180deg,transparent,rgba(7,20,23,.7) 20%,rgba(7,20,23,.7) 80%,transparent)">
+  <div class="wrap about">
+    <div>
+      <h2 style="margin-bottom:22px">About</h2>
+      <p class="big">With over <em>400 directorial ventures</em> in advertising films, OVCs, AVs and documentaries, I love the challenge of combining artistic expression with communication objectives to elevate every film.</p>
+      <div class="chips">
+        <span class="chip">Direction</span><span class="chip">Production</span><span class="chip">Editing &amp; post supervision</span><span class="chip">OVC / TVC</span><span class="chip">Animation</span><span class="chip">Corporate AV</span><span class="chip">Documentary</span><span class="chip">Communication</span><span class="chip">Problem solving</span><span class="chip">Quality in the shortest time, on the lowest budget</span><span class="chip">Creativity</span><span class="chip">Quick learner</span><span class="chip">Good listener</span>
+      </div>
+    </div>
+    <div>
+      <h3 class="sub">Education</h3>
+      <ul class="edu">
+        <li><b>B.A. in English Literature &amp; Linguistics</b><span>East West University · 2010 – 2014</span></li>
+        <li><b>Diploma in 2D &amp; 3D Animation</b><span>2015</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:36px;counter-reset:s}
+.step{position:relative;padding:20px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.step::before{counter-increment:s;content:"Scene " counter(s);display:block;font:600 14px/1 "Barlow Condensed";color:var(--acc);margin-bottom:10px;letter-spacing:.03em}
+.step b{display:block;font-size:17px;line-height:1.25}
+.step span{display:block;color:var(--mute);font-size:14px;margin-top:6px;line-height:1.4}
+@media(max-width:1100px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="process">
+  <div class="wrap">
+    <h2>From brief to final cut</h2>
+    <p class="lead">One person accountable for the whole pipeline — the agency or client gets a single point of contact from the first estimate to the delivered master.</p>
+    <div class="steps">
+      <div class="step"><b>Brief</b><span>From the agency or client</span></div>
+      <div class="step"><b>Estimate</b><span>Budget and plan for approval</span></div>
+      <div class="step"><b>Mood board</b><span>Look, tone and references</span></div>
+      <div class="step"><b>PPM</b><span>Pre-production meeting</span></div>
+      <div class="step"><b>Shoot</b><span>Direction on set</span></div>
+      <div class="step"><b>Edit &amp; post</b><span>Edit, grade, post supervision</span></div>
+      <div class="step"><b>Delivery</b><span>Final project submission</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;margin-top:36px;display:grid;gap:18px}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--acc),var(--acc2),transparent)}
+.job{position:relative;padding:22px 24px;margin-left:40px;border-radius:16px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.job::before{content:"";position:absolute;left:-36px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.job .when{font:600 16px/1 "Barlow Condensed";color:var(--acc);letter-spacing:.03em;white-space:nowrap}
+.job h3{font-size:clamp(24px,3vw,32px);margin-top:8px}
+.job .org{color:var(--acc2);font-weight:700;margin-top:4px}
+.job p{color:var(--mute);margin:10px 0 0;max-width:75ch}
+</style>
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="tl">
+      <div class="job"><div class="when">March 2020 — Present</div><h3>Director / Producer &amp; Senior Video Editor</h3><div class="org">The Tin Drum Ltd. (FCB Bitopi)</div><p>Takes the brief from agency or client, builds the estimate, then runs production end to end — mood board, PPM, shoot, editing and post-production supervision, through to final submission. More than 300 films made for The Tin Drum without a single complaint.</p></div>
+      <div class="job"><div class="when">2017 — 2020</div><h3>Director &amp; Video Editor</h3><div class="org">Freelance</div><p>Directed and edited commercials, corporate AVs and development-sector films for brands, agencies and organisations.</p></div>
+      <div class="job"><div class="when">2013 — 2017</div><h3>Assistant Director &amp; Video Editor</h3><div class="org">Freelance</div><p>Assisted directors on set and cut projects in the edit suite while building a portfolio.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.marq{margin-top:36px;display:grid;gap:14px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);overflow:hidden}
+.row{display:flex;gap:14px;width:max-content;animation:slide 60s linear infinite}
+.row.r2{animation-direction:reverse;animation-duration:70s}
+.row:hover{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.cl{flex:none;width:176px;height:96px;padding:12px 16px;border-radius:14px;background:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -14px rgba(0,0,0,.6)}
+.cl svg{width:100%;height:100%;display:block}
+.r3{animation-duration:66s}
+@media(max-width:600px){.cl{width:136px;height:76px;padding:10px 12px}}
+</style>
+<section class="band" id="clients">
+  <div class="wrap">
+    <h2>Clients I've worked for</h2>
+    <p class="lead">Global FMCG brands, banks and telcos, UN agencies, embassies and government ministries. Hover to pause.</p>
+  </div>
+  <div class="marq" id="marq"></div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(28px,4vw,56px);border-radius:28px;background:linear-gradient(135deg,rgba(255,122,61,.16),rgba(63,208,201,.10)),var(--card);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.contact h2{font-size:clamp(40px,6vw,72px)}
+.cards{display:grid;gap:12px}
+.ci{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:14px;background:rgba(7,20,23,.6);border:1px solid var(--line);text-decoration:none;min-height:56px}
+.ci small{display:block;color:var(--mute);font-size:13px}
+.ci strong{font-size:17px;overflow-wrap:anywhere}
+.ico{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--acc);color:#1a0d05;font-weight:700}
+.copy{margin-left:auto;flex:none;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 14px Manrope;cursor:pointer}
+.copy:hover{border-color:var(--acc)}
+.qr{display:flex;align-items:center;gap:18px;margin-top:28px;padding:14px;border-radius:18px;background:rgba(7,20,23,.6);border:1px solid var(--line);text-decoration:none;max-width:420px}
+.qbox{flex:none;width:132px;height:132px;padding:8px;border-radius:12px;background:#fff}.qbox svg{display:block;width:100%;height:100%}
+.qr b{display:block;font-size:17px}.qr small{display:block;color:var(--mute);font-size:14px;margin-top:4px;line-height:1.4}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}@media(max-width:480px){.ci strong{font-size:15px}.qbox{width:112px;height:112px}}
+footer{padding:32px max(5vw,16px) 48px;color:var(--mute);font-size:14px;text-align:center}
+</style>
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Let's make the next film.</h2>
+      <p class="lead">Brief, budget or just an idea — send it over and get an estimate back fast. References available on request.</p>
+      <a class="qr" href="https://wa.me/8801703232637" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <span class="qbox" id="qr"></span>
+        <span><b>Scan to chat on WhatsApp</b><small>Opens a direct chat with +880 1703 232637. On a phone, tap the code.</small></span>
+      </a>
+    </div>
+    <div class="cards">
+      <div class="ci"><span class="ico">☎</span><span><small>Phone / WhatsApp</small><strong><a href="tel:+8801703232637" style="text-decoration:none">+880 1703 232637</a></strong></span><button class="copy" data-c="+8801703232637" type="button">Copy</button></div>
+      <div class="ci"><span class="ico">@</span><span><small>Work email</small><strong><a href="mailto:moshfique@thetindrumbd.com" style="text-decoration:none">moshfique@thetindrumbd.com</a></strong></span><button class="copy" data-c="moshfique@thetindrumbd.com" type="button">Copy</button></div>
+      <div class="ci"><span class="ico">@</span><span><small>Personal email</small><strong><a href="mailto:MRC2020.01@gmail.com" style="text-decoration:none">MRC2020.01@gmail.com</a></strong></span><button class="copy" data-c="MRC2020.01@gmail.com" type="button">Copy</button></div>
+      <a class="ci" href="https://www.youtube.com/@thetindrum689/videos" target="_blank" rel="noopener"><span class="ico">▶</span><span><small>YouTube</small><strong>All projects</strong></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© <span id="yr"></span> Moshfiqur Rahman · Director, Producer &amp; Senior Video Editor</footer>
+
+<script>
+{
+const P=[
+["goNXxi7Y2bc","TVC","Joya — Talk About Period"],
+["8AYgS3rwqVs","TVC","Robi WiFi — Maldives"],
+["bqiDxaPfpTI","TVC","Robi WiFi"],
+["KjG5hLt8_gc","TVC","Robi My Family Pack"],
+["ulfxtayO5KA","TVC","My Robi Super Deals — Voice"],
+["646QQxHQEUg","TVC","Glucomax-D — CG TVC (5 sec)"],
+["erCBiVSHA8E","OVC & brand film","Kaaruj Brand Film"],
+["YmAuTW2Hgh4","OVC & brand film","Robi WiFi — Net On"],
+["B540Q1GBITo","OVC & brand film","Parachute Advansed Extra Care — Student"],
+["ipl5zpWUAh8","OVC & brand film","Parachute Advansed Extra Care — Housewife"],
+["uCzW9Oftau4","OVC & brand film","Robi — ছোট্ট একটা কাজ · Thalassemia Foundation Hospital"],
+["gyjV8uoN4C8","OVC & brand film","Robi — ছোট্ট একটা কাজ · Etimkhana"],
+["9ea0XxiMRqI","OVC & brand film","Robi — ছোট্ট একটা কাজ · Announcement"],
+["HsTS2SvNnek","Corporate AV","CKDL Corporate AV"],
+["1AaF3zy3GsA","Corporate AV","BSRM × BFF AV"],
+["vVlq9OR47GI","Corporate AV","Standard Chartered × BASA Foundation AV"],
+["rYdOxpowsyg","Corporate AV","AVON Pack Launch AV"],
+["Ko8qG6ARBmg","Corporate AV","Robi × Cha Gorom × Boishakh AV"],
+["M3xWLFs4OcM","Corporate AV","Robi Cricket Kit Distribution AV"],
+["6ZrNWd8GAGk","Corporate AV","Robi Superbike AV"],
+["ZgWVhGhRadc","Corporate AV","Robi Super Robibaar — Father's Day AV"],
+["j4YBFdM4Ge8","Activation","Robi Bowler Hunt — Final Event"],
+["NeJOsdBwnUQ","Activation","Robi Bowler Hunt — Rivalry"],
+["XB8QFgHN0n4","Activation","Robi Bowler Hunt — Mymensingh Recap"],
+["4MfMG4t1qNI","Activation","Robi Bowler Hunt — Rajshahi Recap"],
+["QeTyKSDiJVE","Activation","Robi Super Robibaar — iPhone, Habiganj"],
+["0VX6YwhfPFU","Activation","Robi Super Robibaar — Madaripur"]
+];
+const esc=t=>t.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const G=document.getElementById('pgrid'),F=document.getElementById('fil');
+G.innerHTML=P.map(([id,c,t])=>`<a class="pj" data-c="${esc(c)}" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${id}/maxresdefault.jpg" alt="${esc(t)} thumbnail"><span class="mini"></span></div><div class="pb"><span>${esc(c)}</span><h3>${esc(t)}</h3></div></a>`).join('');
+const cats=["All","TVC","OVC & brand film","Corporate AV","Activation"];
+F.innerHTML=cats.map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-c="${esc(c)}">${esc(c==="All"?`All (${P.length})`:`${c} (${P.filter(p=>p[1]===c).length})`)}</button>`).join('');
+F.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const c=b.dataset.c;G.querySelectorAll('.pj').forEach(p=>{p.style.display=(c==="All"||p.dataset.c===c)?'':'none'})});
+
+const SH=[["Screenshot_2026-12-10_183543_edited.png", 824, 496], ["Screenshot_2026-12-10_183616_edited.png", 839, 514]];
+const L=[[0,29,46,57,49,"ILO"],[0,146,55,95,32,"Swisscontact"],[0,276,49,99,44,"Ministry of Power"],[0,396,49,137,44,"Ministry of Health and Family Welfare"],[0,550,49,100,44,"Ministry of Commerce"],[0,698,47,75,47,"ICT Division"],[0,27,129,61,61,"Government of Bangladesh client"],[0,149,138,85,43,"NESCO"],[0,270,143,113,42,"Biman Bangladesh Airlines"],[0,422,137,85,45,"UNFPA"],[0,579,116,43,89,"UNDP"],[0,683,139,93,52,"German Embassy Dhaka"],[0,27,210,62,68,"Unilever"],[0,140,213,90,60,"Embassy of the Republic of Korea"],[0,286,219,62,50,"Save the Children"],[0,403,229,106,30,"Youngone"],[0,545,220,93,48,"WorldFish"],[0,696,223,88,43,"BGMEA"],[0,17,300,82,61,"City Bank"],[0,141,314,105,33,"BRAC Bank"],[0,277,309,97,43,"Standard Chartered"],[0,417,312,94,37,"BRAC"],[0,557,306,86,49,"bKash"],[0,713,302,44,57,"Upay"],[0,11,405,84,28,"Airtel"],[0,149,405,82,31,"Skitto"],[0,285,382,73,62,"Robi"],[0,406,399,108,42,"Xiaomi"],[0,548,403,106,37,"BSRM"],[0,685,405,97,28,"MetLife"],[1,25,63,102,36,"Singer"],[1,189,53,47,57,"TK Group"],[1,305,57,78,49,"IDLC Finance"],[1,423,70,104,22,"Kaaruj"],[1,576,49,85,65,"Evercare Hospital Dhaka"],[1,692,66,124,30,"foodpanda"],[1,25,146,101,34,"Nescafé"],[1,175,133,75,60,"Berger"],[1,291,145,106,41,"Kansai Nerolac"],[1,438,138,77,46,"Unigas"],[1,558,147,121,36,"Aygaz"],[1,721,135,66,61,"Aarong Dairy"],[1,33,241,86,29,"RedX"],[1,153,234,119,43,"Shakti"],[1,314,225,60,60,"Campaign for Tobacco-Free Kids"],[1,446,219,58,72,"Dekko Isho Group"],[1,582,234,73,42,"Deshal"],[1,710,241,89,28,"Bata"],[1,34,312,84,39,"MSH"],[1,172,311,81,42,"Odonil"],[1,299,308,90,47,"Veet"],[1,434,303,83,64,"Shuchona"],[1,579,298,80,72,"Dabur"],[1,694,319,111,40,"Horlicks"],[1,37,411,81,59,"Dove"],[1,171,401,59,72,"SMC"],[1,290,391,77,78,"Jet"],[1,396,415,145,30,"Air Astra"],[1,561,414,133,45,"Omera LPG"],[1,711,411,114,45,"Femicon"]];
+const tile=(l,dup)=>{const [k,x,y,w,h,n]=l,[f,W,H]=SH[k];return `<span class="cl"${dup?' aria-hidden="true"':''} title="${esc(n)}"><svg viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="${dup?'':esc(n)}"><image href="${f}" width="${W}" height="${H}"/></svg></span>`};
+const row=(a,cls)=>`<div class="row ${cls}">${a.map(l=>tile(l,0)).join('')}${a.map(l=>tile(l,1)).join('')}</div>`;
+document.getElementById('marq').innerHTML=row(L.slice(0,20),'r1')+row(L.slice(20,40),'r2')+row(L.slice(40),'r3');
+
+{const R="0,3f9064fe,20901882,2ebea4ba,2eba3aba,2eb5c4ba,20adfa82,3faaaafe,254c00,2f9cdaf8,176665e2,a941060,307aa854,12c83b18,1905c5e2,1e97fa98,324f46c4,26d8db18,234464aa,2cfc13e8,2044a124,28e82bee,3dde3e,3f9df6b8,20ad5a22,2eaac3ee,2eaf6918,2ebf08fc,2080a7d4,3fb8a978,0".split(','),N=31;let p='';R.forEach((h,y)=>{const b=BigInt('0x'+h).toString(2).padStart(N,'0');for(let x=0;x<N;x++)if(b[x]==='1')p+=`M${x},${y}h1v1h-1z`});document.getElementById('qr').innerHTML=`<svg viewBox="0 0 ${N} ${N}" shape-rendering="crispEdges" role="img" aria-label="QR code to chat on WhatsApp"><rect width="${N}" height="${N}" fill="#fff"/><path d="${p}" fill="#071417"/></svg>`}
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',e=>{
+  e.preventDefault();e.stopPropagation();
+  const t=b.textContent;
+  navigator.clipboard.writeText(b.dataset.c).then(()=>{b.textContent='Copied'},()=>{b.textContent='Select it'}).finally(()=>setTimeout(()=>b.textContent=t,1600));
+}));
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// timecode
+const tc=document.getElementById('tc');let f=0;
+if(!reduce)setInterval(()=>{f++;const fr=f%25,s=Math.floor(f/25),p=n=>String(n).padStart(2,'0');tc.textContent=`00:${p(Math.floor(s/60)%60)}:${p(s%60)}:${p(fr)}`},40);
+// tilt
+const vf=document.getElementById('vf');
+if(!reduce&&matchMedia('(hover:hover)').matches){
+  vf.parentElement.addEventListener('mousemove',e=>{const r=vf.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;vf.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`});
+  vf.parentElement.addEventListener('mouseleave',()=>vf.style.transform='');
+}
+window.__reduce=reduce;
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const host=document.getElementById('stage');
+if(window.THREE){try{
+const reduce=window.__reduce;
+const W=()=>innerWidth,H=()=>innerHeight;
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(W(),H());host.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x071417,0.045);
+const cam=new THREE.PerspectiveCamera(55,W()/H(),0.1,100);cam.position.set(0,0,14);
+
+// film frame texture
+const fc=document.createElement('canvas');fc.width=256;fc.height=192;const g=fc.getContext('2d');
+g.fillStyle='#0b0b0b';g.fillRect(0,0,256,192);
+const grd=g.createLinearGradient(0,30,256,162);grd.addColorStop(0,'#ff7a3d');grd.addColorStop(.55,'#7a3a2a');grd.addColorStop(1,'#1f6f73');
+g.fillStyle=grd;g.fillRect(14,30,228,132);
+g.fillStyle='#f3eee6';for(let i=0;i<10;i++){g.fillRect(8+i*25,8,14,12);g.fillRect(8+i*25,172,14,12)}
+const tex=new THREE.CanvasTexture(fc);
+
+const reel=new THREE.Group();scene.add(reel);
+const N=26,RAD=7.2;
+for(let i=0;i<N;i++){
+  const a=i/N*Math.PI*2;
+  const m=new THREE.Mesh(new THREE.PlaneGeometry(1.9,1.42),new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,transparent:true,opacity:.55}));
+  m.position.set(Math.cos(a)*RAD,Math.sin(a*2)*.35,Math.sin(a)*RAD);m.lookAt(0,m.position.y,0);reel.add(m);
+}
+reel.rotation.set(.38,0,-.18);reel.position.set(3.2,.4,-3);
+
+// lens rings
+const lens=new THREE.Group();scene.add(lens);
+const ringCols=[0xff7a3d,0x3fd0c9,0xf3eee6];
+for(let i=0;i<3;i++){
+  const t=new THREE.Mesh(new THREE.TorusGeometry(2.2+i*.55,.025+i*.01,12,140),new THREE.MeshBasicMaterial({color:ringCols[i],transparent:true,opacity:.65-i*.15}));
+  t.rotation.x=Math.PI/2+i*.25;lens.add(t);
+}
+const ico=new THREE.Mesh(new THREE.IcosahedronGeometry(1.3,1),new THREE.MeshBasicMaterial({color:0x3fd0c9,wireframe:true,transparent:true,opacity:.35}));lens.add(ico);
+lens.position.copy(reel.position);
+
+// dust / bokeh
+const P=1600,pos=new Float32Array(P*3),col=new Float32Array(P*3);
+const cA=new THREE.Color(0xff9a5c),cB=new THREE.Color(0x3fd0c9),cC=new THREE.Color(0xf3eee6);
+for(let i=0;i<P;i++){pos[i*3]=(Math.random()-.5)*40;pos[i*3+1]=(Math.random()-.5)*26;pos[i*3+2]=(Math.random()-.5)*30-4;
+ const c=[cA,cB,cC][i%3];col[i*3]=c.r;col[i*3+1]=c.g;col[i*3+2]=c.b}
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));pg.setAttribute('color',new THREE.BufferAttribute(col,3));
+const sc=document.createElement('canvas');sc.width=sc.height=64;const sg=sc.getContext('2d');const rg=sg.createRadialGradient(32,32,0,32,32,32);rg.addColorStop(0,'rgba(255,255,255,1)');rg.addColorStop(.4,'rgba(255,255,255,.35)');rg.addColorStop(1,'rgba(255,255,255,0)');sg.fillStyle=rg;sg.fillRect(0,0,64,64);
+const dust=new THREE.Points(pg,new THREE.PointsMaterial({size:.16,map:new THREE.CanvasTexture(sc),vertexColors:true,transparent:true,opacity:.8,depthWrite:false,blending:THREE.AdditiveBlending}));
+scene.add(dust);
+
+// light beam
+const beam=new THREE.Mesh(new THREE.ConeGeometry(4,22,40,1,true),new THREE.MeshBasicMaterial({color:0xff7a3d,transparent:true,opacity:.05,side:THREE.DoubleSide,depthWrite:false,blending:THREE.AdditiveBlending}));
+beam.position.set(-7,6,-8);beam.rotation.z=-.9;scene.add(beam);
+
+const layout=()=>{const mob=W()<860;reel.position.x=mob?0:3.2;reel.position.y=mob?2.2:.4;lens.position.copy(reel.position)};layout();
+let mx=0,my=0,sy=0;
+addEventListener('pointermove',e=>{mx=e.clientX/W()-.5;my=e.clientY/H()-.5},{passive:true});
+addEventListener('scroll',()=>{sy=scrollY/Math.max(1,document.body.scrollHeight-H())},{passive:true});
+addEventListener('resize',()=>{renderer.setSize(W(),H());cam.aspect=W()/H();cam.updateProjectionMatrix();layout();if(reduce)renderer.render(scene,cam)});
+const clock=new THREE.Clock();
+const tick=()=>{
+  const t=clock.getElapsedTime();
+  reel.rotation.y=t*.12+sy*3;
+  lens.rotation.y=t*.3;lens.rotation.z=Math.sin(t*.4)*.3;ico.rotation.x=t*.25;
+  lens.children.forEach((r,i)=>{if(i<3)r.rotation.z=t*(.2+i*.15)*(i%2?-1:1)});
+  dust.rotation.y=t*.015;dust.position.y=Math.sin(t*.2)*.3;
+  cam.position.x+=(mx*2.4-cam.position.x)*.04;
+  cam.position.y+=(-my*1.6-sy*3-cam.position.y)*.04;
+  cam.position.z=14-sy*4;
+  cam.lookAt(0,-sy*3,0);
+  renderer.render(scene,cam);
+  requestAnimationFrame(tick);
+};
+if(reduce)renderer.render(scene,cam);else tick();
+}catch(e){}}
+}
+</script>
+</body>
+</html>
